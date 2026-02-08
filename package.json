@@ -1,0 +1,21 @@
+{
+  "name": "qa-automation",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  
+  "scripts": {
+  "test": "npx wdio run wdio.conf.js"
+},
+
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@wdio/cli": "^9.23.3",
+    "@wdio/cucumber-framework": "^9.23.3",
+    "@wdio/local-runner": "^9.23.3",
+    "@wdio/spec-reporter": "^9.23.3"
+  }
+}
