@@ -23,14 +23,14 @@ Currently, the project includes:
 
 qa-automation/
 ├── features/
-│ ├── login.feature
-│ └── step-definitions/
-│ └── login.steps.js
-├── node_modules/
-├── package.json
+│   ├── login.feature
+│   └── step-definitions/
+│       └── login.steps.js
+├── .gitignore
+├── README.md
 ├── package-lock.json
-├── wdio.conf.js
-└── README.md
+├── package.json
+└── wdio.conf.js
 
 ### Description
 - **features/**: Contains Gherkin `.feature` files
